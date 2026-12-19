@@ -1,187 +1,159 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yuck Guedes | Desenvolvedor de Software</title>
-  <meta name="description" content="Portfólio de Yuck Guedes, desenvolvedor de software formado em Análise e Desenvolvimento de Sistemas. Projetos em Python, Flask, React e mobile.">
-  <meta name="theme-color" content="#fff8ec">
-  <meta property="og:title" content="Yuck Guedes | Desenvolvedor de Software">
-  <meta property="og:description" content="Aplicações web e mobile com Python, Flask e React. Veja meus projetos.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://yuckguedes.github.io/img/bookmovie.jpg">
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuck Guedes · Desenvolvedor de Software</title>
+<meta name="description" content="Portfólio de Yuck Guedes, desenvolvedor de software em Picos, Piauí.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<a class="skip" href="#sobre">Pular para o conteúdo</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#inicio">Yuck Guedes</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
 
-  <header class="topo" id="topo">
-    <div class="container topo-in">
-      <a href="#inicio" class="logo" aria-label="Yuck Guedes, início">yuck<span>.</span>dev</a>
-      <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="menu" class="menu" aria-label="Principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#tecnologias">Tecnologias</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#contato" class="menu-cta">Contato</a>
-      </nav>
+<main>
+<section id="inicio" class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text reveal">
+      <span class="chip"><i class="dot"></i>Aberto a oportunidades</span>
+      <h1>Yuck Guedes</h1>
+      <p class="role">Desenvolvedor de Software</p>
+      <p class="lead">Transformo ideias em aplicações web e mobile que funcionam de ponta a ponta, do banco de dados à tela.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projetos">Ver projetos <span aria-hidden="true">→</span></a>
+        <a class="btn" href="#contato">Entrar em contato</a>
+      </div>
+      <p class="meta">Picos, Piauí · Análise e Desenvolvimento de Sistemas</p>
     </div>
-  </header>
+    <div class="photo reveal">
+      <img src="img/foto-profissional.PNG" alt="Retrato de Yuck Guedes" width="900" height="900">
+    </div>
+  </div>
+</section>
 
-  <main id="conteudo">
-    <section id="inicio" class="hero">
-      <div class="container hero-in">
-        <div class="hero-texto reveal">
-          <p class="adesivo">👋 Olá, eu sou</p>
-          <h1>Yuck <span class="marca">Guedes</span></h1>
-          <p class="papel">Desenvolvedor de Software</p>
-          <p class="lead">Formado em Análise e Desenvolvimento de Sistemas. Transformo ideias em aplicações web e mobile que funcionam de ponta a ponta, com Python, Flask e React.</p>
-          <div class="botoes">
-            <a class="btn primario" href="#projetos">Ver projetos <span aria-hidden="true">→</span></a>
-            <a class="btn claro" href="#contato">Falar comigo</a>
-          </div>
-          <ul class="redes" aria-label="Redes">
-            <li><a href="https://github.com/yuckguedes" target="_blank" rel="noopener" aria-label="GitHub de Yuck Guedes">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a></li>
-            <li><a href="https://www.linkedin.com/in/yuck-guedes-79278a258" target="_blank" rel="noopener" aria-label="LinkedIn de Yuck Guedes">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a></li>
-            <li><a href="mailto:yuckguedes@gmail.com" aria-label="Enviar e-mail">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.5l8 5 8-5V7H4Zm16 10V9.85l-8 5-8-5V17h16Z"/></svg></a></li>
-          </ul>
-        </div>
+<section id="sobre" class="section">
+  <div class="wrap grid2">
+    <div class="reveal">
+      <p class="eyebrow">Sobre</p>
+      <h2>Do banco de dados à tela.</h2>
+    </div>
+    <div class="reveal prose">
+      <p>Sou desenvolvedor de software, formado em Análise e Desenvolvimento de Sistemas, e moro em Picos, no Piauí. Transformo ideias em aplicações web e mobile que funcionam de ponta a ponta, do banco de dados à tela.</p>
+      <p>Tenho experiência prática com Python, Flask, Django, React, Next.js e React Native. Gosto de organizar o código em camadas, escrever testes e publicar o que construo.</p>
+      <p>Fora do computador, gosto de futebol e de jogos.</p>
+    </div>
+  </div>
+</section>
 
-        <div class="hero-foto reveal">
-          <span class="forma f1" aria-hidden="true"></span>
-          <span class="forma f2" aria-hidden="true"></span>
-          <div class="moldura">
-            <img src="img/foto-profissional.PNG" alt="Foto de Yuck Guedes" width="900" height="900">
-          </div>
-          <svg class="selo-giro" viewBox="0 0 120 120" aria-hidden="true">
-            <defs><path id="circulo" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
-            <circle cx="60" cy="60" r="58" class="selo-fundo"/>
-            <text><textPath href="#circulo" startOffset="0" textLength="266" lengthAdjust="spacing">ABERTO A OPORTUNIDADES · DEV ·</textPath></text>
-            <text x="60" y="71" text-anchor="middle" class="selo-seta">↗</text>
-          </svg>
-          <span class="flutua fl-a">Python</span>
-          <span class="flutua fl-b">Flask</span>
-          <span class="flutua fl-c">React</span>
-        </div>
+<section id="tecnologias" class="section alt">
+  <div class="wrap">
+    <div class="reveal head">
+      <p class="eyebrow">Tecnologias</p>
+      <h2>O que uso no dia a dia.</h2>
+    </div>
+    <div class="tech reveal">
+      <div class="card">
+        <h3>Linguagens</h3>
+        <ul class="chips"><li>Python</li><li>TypeScript</li><li>Java</li><li>SQL</li></ul>
       </div>
-    </section>
-
-    <div class="faixa" aria-hidden="true">
-      <div class="faixa-trilho">
-        <span>Python</span><span>Flask</span><span>Django</span><span>React</span><span>Next.js</span><span>React Native</span><span>SQL</span><span>Docker</span><span>Git</span>
-        <span>Python</span><span>Flask</span><span>Django</span><span>React</span><span>Next.js</span><span>React Native</span><span>SQL</span><span>Docker</span><span>Git</span>
+      <div class="card">
+        <h3>Web</h3>
+        <ul class="chips"><li>Flask</li><li>Django</li><li>React</li><li>Next.js</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li></ul>
+      </div>
+      <div class="card">
+        <h3>Mobile</h3>
+        <ul class="chips"><li>React Native</li><li>Expo</li></ul>
+      </div>
+      <div class="card">
+        <h3>Ferramentas</h3>
+        <ul class="chips"><li>Git</li><li>GitHub</li><li>Docker</li><li>GitHub Actions</li><li>pytest</li></ul>
       </div>
     </div>
+  </div>
+</section>
 
-    <section id="sobre" class="secao">
-      <div class="container">
-        <p class="eyebrow reveal">Sobre mim</p>
-        <h2 class="reveal">Código organizado, <span class="marca">projetos completos</span></h2>
-        <div class="bento">
-          <article class="bloco grande reveal">
-            <p>Sou formado em <strong>Análise e Desenvolvimento de Sistemas</strong> e gosto de transformar ideias em aplicações que funcionam de ponta a ponta: do banco de dados à tela que o usuário usa.</p>
-            <p>Tenho experiência prática com desenvolvimento web e mobile, usando <strong>Python, Flask, Django, React, Next.js e React Native</strong>. Gosto de organizar o código em camadas, escrever testes e publicar o que construo.</p>
-            <p>Fora do código, gosto de futebol e de jogos.</p>
-          </article>
-          <article class="bloco amarelo reveal"><span class="bloco-t">Formação</span><strong>Análise e Desenvolvimento de Sistemas</strong></article>
-          <article class="bloco azul reveal"><span class="bloco-t">Foco</span><strong>Python, web e mobile</strong></article>
-          <article class="bloco coral reveal"><span class="bloco-t">Local</span><strong>Picos, Piauí</strong></article>
-          <article class="bloco menta reveal"><span class="bloco-t">Status</span><strong><span class="ponto"></span> Aberto a oportunidades</strong></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="tecnologias" class="secao alt">
-      <div class="container">
-        <p class="eyebrow reveal">Tecnologias</p>
-        <h2 class="reveal">Com o que eu <span class="marca">trabalho</span></h2>
-        <div class="tec-grade">
-          <article class="tec t-azul reveal"><h3>Linguagens</h3><ul class="chips"><li>Python</li><li>TypeScript</li><li>Java</li><li>SQL</li></ul></article>
-          <article class="tec t-amarelo reveal"><h3>Web</h3><ul class="chips"><li>Flask</li><li>Django</li><li>React</li><li>Next.js</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li></ul></article>
-          <article class="tec t-coral reveal"><h3>Mobile</h3><ul class="chips"><li>React Native</li><li>Expo</li></ul></article>
-          <article class="tec t-menta reveal"><h3>Ferramentas</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>Docker</li><li>GitHub Actions</li><li>pytest</li></ul></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projetos" class="secao">
-      <div class="container">
-        <p class="eyebrow reveal">Projetos</p>
-        <h2 class="reveal">O que eu já <span class="marca">construí</span></h2>
-
-        <article class="projeto reveal">
-          <div class="projeto-num" aria-hidden="true">01</div>
-          <a class="janela" href="https://bookmovie-zzu3.onrender.com" target="_blank" rel="noopener" aria-label="Abrir o site do BookMovie">
-            <div class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span>bookmovie.onrender.com</span></div>
-            <img src="img/bookmovie.jpg" alt="Tela inicial do BookMovie com filmes em cartaz" loading="lazy" width="1280" height="800">
-          </a>
-          <div class="projeto-corpo">
-            <p class="projeto-tipo"><span class="ponto"></span> No ar</p>
-            <h3>BookMovie</h3>
-            <p>Catálogo de filmes e livros, no estilo Letterboxd e Skoob. Tem contas de usuário, lista por status, notas e resenhas, perfil público com a retrospectiva do ano, filmes em cartaz pelo TMDB e livros em alta pelo Open Library.</p>
-            <ul class="chips pequeno"><li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>JavaScript</li><li>Docker</li><li>GitHub Actions</li></ul>
-            <div class="botoes">
-              <a class="btn primario" href="https://bookmovie-zzu3.onrender.com" target="_blank" rel="noopener">Ver site <span aria-hidden="true">↗</span></a>
-              <a class="btn claro" href="https://github.com/yuckguedes/BookMovie" target="_blank" rel="noopener">Código</a>
-            </div>
-            <p class="nota">Hospedado em plano gratuito: a primeira visita pode levar cerca de 30 segundos para acordar o servidor.</p>
-          </div>
-        </article>
-
-        <article class="projeto invertido reveal">
-          <div class="projeto-num" aria-hidden="true">02</div>
-          <a class="janela arte" href="https://github.com/yuckguedes/Vitrinarte" target="_blank" rel="noopener" aria-label="Abrir o código do Vitrinarte">
-            <div class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span>vitrinarte</span></div>
-            <div class="arte-cena" aria-hidden="true">
-              <span class="quadro q1"></span><span class="quadro q2"></span><span class="quadro q3"></span>
-              <span class="arte-nome">Vitrinarte</span>
-            </div>
-          </a>
-          <div class="projeto-corpo">
-            <p class="projeto-tipo">Projeto web</p>
-            <h3>Vitrinarte</h3>
-            <p>Vitrine digital para artistas apresentarem suas obras. Os artistas se cadastram, enviam imagens (armazenadas na nuvem), criam, editam e excluem suas artes em um painel, e cada um ganha uma página de perfil para o público conhecer o trabalho.</p>
-            <ul class="chips pequeno"><li>Python</li><li>Flask</li><li>Flask-Login</li><li>SQLAlchemy</li><li>Bootstrap</li><li>Cloudinary</li></ul>
-            <div class="botoes">
-              <a class="btn primario" href="https://github.com/yuckguedes/Vitrinarte" target="_blank" rel="noopener">Ver código <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="contato" class="contato-secao">
-      <div class="container">
-        <div class="contato reveal">
-          <p class="eyebrow">Contato</p>
-          <h2>Vamos conversar?</h2>
-          <p class="contato-texto">Estou aberto a oportunidades, projetos e conexões na área de tecnologia. Me chame por e-mail, pelo LinkedIn ou veja meu código no GitHub.</p>
-          <div class="botoes centro">
-            <a class="btn escuro" href="mailto:yuckguedes@gmail.com">Enviar e-mail</a>
-            <a class="btn branco" href="https://www.linkedin.com/in/yuck-guedes-79278a258" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="btn branco" href="https://github.com/yuckguedes" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="rodape">
-    <div class="container">
-      <p>&copy; 2026 Yuck Guedes. Feito à mão com HTML, CSS e JavaScript.</p>
-      <a href="#topo">Voltar ao topo ↑</a>
+<section id="projetos" class="section">
+  <div class="wrap">
+    <div class="reveal head">
+      <p class="eyebrow">Projetos</p>
+      <h2>Alguns trabalhos.</h2>
     </div>
-  </footer>
 
-  <script src="js/main.js" defer></script>
+    <article class="project reveal">
+      <div class="shot">
+        <img src="img/bookmovie.jpg" alt="Captura de tela do BookMovie, catálogo de filmes e livros" width="1280" height="800">
+      </div>
+      <div class="p-body">
+        <span class="num">01</span>
+        <h3>BookMovie</h3>
+        <p>Catálogo de filmes e livros no estilo Letterboxd e Skoob, com contas de usuário, lista por status, notas e resenhas, perfil público com retrospectiva do ano, filmes em cartaz pelo TMDB e livros em alta pelo Open Library.</p>
+        <ul class="chips"><li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>JavaScript</li><li>Docker</li><li>GitHub Actions</li></ul>
+        <div class="links">
+          <a class="btn primary" href="https://bookmovie-zzu3.onrender.com" target="_blank" rel="noopener">Ver o site <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://github.com/yuckguedes/BookMovie" target="_blank" rel="noopener">Código <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="note">Hospedado em plano gratuito: a primeira visita pode levar cerca de 30 segundos.</p>
+      </div>
+    </article>
+
+    <article class="project reveal rev">
+      <div class="gallery" data-gallery>
+        <div class="shot">
+          <img src="img/vitrinarte-inicio.jpg" alt="Página inicial do Vitrinarte com a obra Noite Estrelada em destaque" width="1366" height="597" data-slide="0" loading="lazy">
+          <img src="img/vitrinarte-painel.jpg" alt="Painel do artista no Vitrinarte, com a lista de artes e botões para editar e excluir" width="1366" height="646" data-slide="1" loading="lazy" hidden>
+        </div>
+        <div class="tabs" role="group" aria-label="Telas do Vitrinarte">
+          <button type="button" class="tab on" aria-pressed="true" data-go="0">Vitrine</button>
+          <button type="button" class="tab" aria-pressed="false" data-go="1">Painel do artista</button>
+        </div>
+      </div>
+      <div class="p-body">
+        <span class="num">02</span>
+        <h3>Vitrinarte</h3>
+        <p>Vitrine digital para artistas, com cadastro e login, envio de imagens para a nuvem, painel para criar, editar e excluir artes e uma página de perfil para cada artista.</p>
+        <ul class="chips"><li>Python</li><li>Flask</li><li>Flask-Login</li><li>SQLAlchemy</li><li>Bootstrap</li><li>Cloudinary</li></ul>
+        <div class="links">
+          <a class="btn" href="https://github.com/yuckguedes/Vitrinarte" target="_blank" rel="noopener">Código <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="contato" class="section alt">
+  <div class="wrap">
+    <div class="contact reveal">
+      <p class="eyebrow">Contato</p>
+      <h2>Vamos conversar?</h2>
+      <p>Estou aberto a oportunidades. Fale comigo por e-mail ou pelas redes.</p>
+      <div class="links center">
+        <a class="btn primary" href="mailto:yuckguedes@gmail.com">Enviar e-mail <span aria-hidden="true">→</span></a>
+        <a class="btn" href="https://github.com/yuckguedes" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="btn" href="https://www.linkedin.com/in/yuck-guedes-79278a258" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><p>© 2026 Yuck Guedes</p></div>
+</footer>
+<script src="js/main.js"></script>
 </body>
 </html>
