@@ -95,11 +95,37 @@
     </div>
 
     <article class="project reveal">
-      <div class="shot">
-        <img src="img/bookmovie.jpg" alt="Captura de tela do BookMovie, catálogo de filmes e livros" width="1280" height="800">
+      <div class="gallery" data-gallery>
+        <div class="shot light">
+          <img src="img/websaude-logo.jpg" alt="Logo do Web Saúde, uma lupa com uma cruz ao lado do nome" width="1342" height="627" data-slide="0">
+          <img src="img/websaude.jpg" alt="Tela inicial do Web Saúde, com filtros de busca, lista de estabelecimentos de saúde e mapa" width="1342" height="627" data-slide="1" loading="lazy" hidden>
+        </div>
+        <div class="tabs" role="group" aria-label="Telas do Web Saúde">
+          <button type="button" class="tab on" aria-pressed="true" data-go="0">Logo</button>
+          <button type="button" class="tab" aria-pressed="false" data-go="1">Tela inicial</button>
+        </div>
       </div>
       <div class="p-body">
         <span class="num">01</span>
+        <h3>Web Saúde <span class="status">Em desenvolvimento</span></h3>
+        <p>Sistema web que centraliza informações sobre estabelecimentos de saúde, com busca por tipo, especialidade e cidade, mapa com a localização de cada unidade e avaliações. Estou trabalhando nele atualmente.</p>
+        <ul class="chips"><li>React</li><li>Next.js</li><li>Bootstrap</li></ul>
+      </div>
+    </article>
+
+    <article class="project reveal rev">
+      <div class="gallery" data-gallery>
+        <div class="shot dark">
+          <img src="img/bookmovie-logo.jpg" alt="Logo do BookMovie" width="1342" height="639" data-slide="0">
+          <img src="img/bookmovie.jpg" alt="Tela inicial do BookMovie, com destaque de filme em cartaz e prateleiras de filmes e livros" width="1342" height="639" data-slide="1" loading="lazy" hidden>
+        </div>
+        <div class="tabs" role="group" aria-label="Telas do BookMovie">
+          <button type="button" class="tab on" aria-pressed="true" data-go="0">Logo</button>
+          <button type="button" class="tab" aria-pressed="false" data-go="1">Tela inicial</button>
+        </div>
+      </div>
+      <div class="p-body">
+        <span class="num">02</span>
         <h3>BookMovie</h3>
         <p>Catálogo de filmes e livros no estilo Letterboxd e Skoob, com contas de usuário, lista por status, notas e resenhas, perfil público com retrospectiva do ano, filmes em cartaz pelo TMDB e livros em alta pelo Open Library.</p>
         <ul class="chips"><li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>JavaScript</li><li>Docker</li><li>GitHub Actions</li></ul>
@@ -111,7 +137,7 @@
       </div>
     </article>
 
-    <article class="project reveal rev">
+    <article class="project reveal">
       <div class="gallery" data-gallery>
         <div class="shot">
           <img src="img/vitrinarte-inicio.jpg" alt="Página inicial do Vitrinarte com a obra Noite Estrelada em destaque" width="1366" height="597" data-slide="0" loading="lazy">
@@ -123,7 +149,7 @@
         </div>
       </div>
       <div class="p-body">
-        <span class="num">02</span>
+        <span class="num">03</span>
         <h3>Vitrinarte</h3>
         <p>Vitrine digital para artistas, com cadastro e login, envio de imagens para a nuvem, painel para criar, editar e excluir artes e uma página de perfil para cada artista.</p>
         <ul class="chips"><li>Python</li><li>Flask</li><li>Flask-Login</li><li>SQLAlchemy</li><li>Bootstrap</li><li>Cloudinary</li></ul>
@@ -154,6 +180,12 @@
 <footer class="foot">
   <div class="wrap"><p>© 2026 Yuck Guedes</p></div>
 </footer>
+<dialog class="lightbox" id="lightbox" aria-label="Imagem ampliada">
+  <button type="button" class="lb-close" aria-label="Fechar imagem">×</button>
+  <img id="lb-img" alt="">
+  <p class="lb-cap" id="lb-cap"></p>
+</dialog>
+
 <script src="js/main.js"></script>
 </body>
 </html>

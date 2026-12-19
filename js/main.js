@@ -32,3 +32,48 @@ document.querySelectorAll('[data-gallery]').forEach(g => {
     });
   }));
 });
+
+/* Ampliar imagens dos projetos */
+(() => {
+  const dlg = document.getElementById('lightbox');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  const big = document.getElementById('lb-img');
+  const cap = document.getElementById('lb-cap');
+  const root = document.documentElement;
+
+  const abrir = (img) => {
+    big.src = img.currentSrc || img.src;
+    big.alt = img.alt;
+    cap.textContent = img.alt;
+    root.classList.add('lb-open');
+    dlg.showModal();
+  };
+  dlg.addEventListener('close', () => { root.classList.remove('lb-open'); big.removeAttribute('src'); });
+  dlg.addEventListener('click', (e) => { if (e.target === dlg || e.target.closest('.lb-close')) dlg.close(); });
+
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const lupa = () => {
+    const s = document.createElementNS(svgNS, 'svg');
+    s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('fill', 'none'); s.setAttribute('stroke', 'currentColor');
+    s.setAttribute('stroke-width', '2'); s.setAttribute('stroke-linecap', 'round'); s.setAttribute('aria-hidden', 'true');
+    const c = document.createElementNS(svgNS, 'circle'); c.setAttribute('cx', '11'); c.setAttribute('cy', '11'); c.setAttribute('r', '7');
+    const l = document.createElementNS(svgNS, 'path'); l.setAttribute('d', 'M20 20l-4-4M11 8v6M8 11h6');
+    s.append(c, l);
+    return s;
+  };
+
+  document.querySelectorAll('.project .shot').forEach((shot) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'zoom-btn';
+    btn.setAttribute('aria-label', 'Ampliar imagem');
+    btn.title = 'Ampliar imagem';
+    btn.append(lupa());
+    btn.addEventListener('click', () => {
+      const atual = [...shot.querySelectorAll('img')].find((i) => !i.hidden);
+      if (atual) abrir(atual);
+    });
+    shot.append(btn);
+    shot.querySelectorAll('img').forEach((img) => img.addEventListener('click', () => abrir(img)));
+  });
+})();
